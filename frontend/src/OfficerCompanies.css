@@ -1,0 +1,184 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+/* MAIN PAGE */
+
+.companies-page {
+  min-height: 100vh;
+  width: 100%;
+  padding: 40px;
+  background: #F8F0F2;
+  color: #3A0E1E;
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* PAGE HEADING */
+
+.companies-page h1 {
+  margin: 0 0 10px;
+  color: #3A0E1E;
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.companies-subtitle {
+  margin: 0 0 30px;
+  color: #76535E;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* TOTAL COMPANIES CARD */
+
+.companies-count {
+  width: 260px;
+  margin-bottom: 35px;
+  padding: 24px;
+  background: #FFFAFB;
+  border: 1px solid #E7C7CF;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(58, 14, 30, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.companies-count:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(58, 14, 30, 0.10);
+}
+
+.companies-count p:first-child {
+  margin: 0 0 12px;
+  color: #76535E;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.companies-count h2 {
+  margin: 0 0 8px;
+  color: #8E2D3B;
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+}
+
+.companies-count p:last-child {
+  margin: 0;
+  color: #76535E;
+  font-size: 13px;
+}
+
+/* COMPANY LIST */
+
+.company-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+}
+
+/* COMPANY CARD */
+
+.company-card {
+  padding: 25px;
+  background: #FFFAFB;
+  border: 1px solid #E7C7CF;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(58, 14, 30, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+    border-color 0.3s ease;
+  animation: companyFadeIn 0.5s ease;
+}
+
+.company-card:hover {
+  transform: translateY(-5px);
+  border-color: #A07A80;
+  box-shadow: 0 12px 28px rgba(58, 14, 30, 0.10);
+}
+
+.company-card h3 {
+  margin: 0 0 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #E7C7CF;
+  color: #3A0E1E;
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.company-card p {
+  margin: 11px 0;
+  color: #76535E;
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.company-card p strong {
+  color: #8E2D3B;
+  font-weight: 700;
+}
+
+/* LOADING / ERROR / EMPTY MESSAGE */
+
+.companies-message {
+  margin-top: 25px;
+  padding: 25px;
+  background: #FFFAFB;
+  border: 1px solid #E7C7CF;
+  border-radius: 16px;
+  color: #76535E;
+  font-size: 15px;
+  text-align: center;
+}
+
+/* ANIMATION */
+
+@keyframes companyFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .companies-page {
+    padding: 25px 18px;
+  }
+
+  .companies-page h1 {
+    font-size: 28px;
+  }
+
+  .companies-count {
+    width: 100%;
+  }
+
+  .company-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .companies-page {
+    padding: 20px 14px;
+  }
+
+  .companies-page h1 {
+    font-size: 25px;
+  }
+
+  .company-card {
+    padding: 20px;
+  }
+}

@@ -908,3 +908,85 @@ a {
     animation: none;
   }
 }
+
+/* FIX ONLY THE FOUR INVISIBLE TEXT ELEMENTS */
+
+/* Navbar PlaceIQ */
+.app .navbar .brand {
+  color: var(--porcelain) !important;
+  -webkit-text-fill-color: var(--porcelain) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Login button */
+.app .navbar .nav-button {
+  color: var(--porcelain) !important;
+  -webkit-text-fill-color: var(--porcelain) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Discover More button */
+.app .hero-actions .secondary-button {
+  color: var(--porcelain) !important;
+  -webkit-text-fill-color: var(--porcelain) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* DESIGNED FOR YOUR FUTURE */
+.app .visual-footer span:first-child {
+  color: var(--blush) !important;
+  -webkit-text-fill-color: var(--blush) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.app .navbar .brand::first-letter {
+  color: var(--porcelain) !important;
+  -webkit-text-fill-color: var(--porcelain) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* =========================================
+   PLACEIQ - REQUESTED TEXT COLOUR FIXES
+   Only targeted colour changes
+========================================= */
+
+/* 1. P inside the PlaceIQ logo - Burgundy */
+.app .navbar .brand-icon {
+  color: var(--cherry) !important;
+  -webkit-text-fill-color: var(--cherry) !important;
+}
+
+/* 2. Left and right outer strips - Burgundy */
+html,
+body,
+#root {
+  background: var(--cherry) !important;
+}
+
+.app {
+  background: var(--cherry);
+}
+
+/* 3. Your career space - Pink */
+.app .visual-heading {
+  color: var(--blush) !important;
+  -webkit-text-fill-color: var(--blush) !important;
+}
+
+/* 4. Opportunities await - Pink */
+.app .visual-box h3 {
+  color: var(--blush) !important;
+  -webkit-text-fill-color: var(--blush) !important;
+}
+
+/* 5. Your journey matters - Burgundy */
+.app .tag-bottom {
+  color: var(--cherry) !important;
+  -webkit-text-fill-color: var(--cherry) !important;
+}
+

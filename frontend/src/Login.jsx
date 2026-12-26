@@ -19,11 +19,7 @@ function Login() {
         headers: {
           'Content-Type': 'application/json'
         },
-        body: JSON.stringify({
-          email,
-          password,
-          role
-        })
+        body: JSON.stringify({ email, password, role })
       })
 
       const data = await response.json()
@@ -32,14 +28,21 @@ function Login() {
         throw new Error(data.detail || 'Login failed')
       }
 
-      // Save JWT token
+      if (!data.access_token) {
+        throw new Error('Login succeeded, but no access token was received.')
+      }
+
       sessionStorage.setItem('access_token', data.access_token)
+      sessionStorage.setItem('user_role', data.role || role)
 
       setMessage('Login successful!')
 
-      // Open student profile after login
       if (data.role === 'Student') {
         window.location.href = '/dashboard'
+      } else if (data.role === 'Placement Officer') {
+        window.location.href = '/officer/dashboard'
+      } else {
+        setMessage('Login successful! Dashboard for this role is not connected yet.')
       }
 
     } catch (error) {
@@ -98,16 +101,14 @@ function Login() {
             {loading ? 'Connecting...' : 'Sign In ↗'}
           </button>
 
-          {message && (
-            <p role="status">{message}</p>
-          )}
+          {message && <p role="status">{message}</p>}
         </form>
 
         <p>
-  Don't have an account? <a href="/register">Create Account</a>
-</p>
+          Don't have an account? <a href="/register">Create Account</a>
+        </p>
 
-<a href="/">← Back to Home</a>
+        <a href="/">← Back to Home</a>
       </div>
     </div>
   )

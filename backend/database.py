@@ -1,3 +1,4 @@
+
 import os
 from dotenv import load_dotenv
 from pymongo import AsyncMongoClient
@@ -14,9 +15,17 @@ if not MONGO_URI:
 client = AsyncMongoClient(MONGO_URI)
 
 database = client["placeiq"]
+
+# Existing collections
 students_collection = database["students"]
 users_collection = database["users"]
 opportunities_collection = database["opportunities"]
+companies_collection = database["companies"]
+applicants_collection = database["applicants"]
+
+# AI Mock Test results
+mock_test_results_collection = database["mock_test_results"]
+
 
 async def test_connection():
     try:

@@ -1,15 +1,25 @@
 
 import './App.css'
+
 import Login from './Login'
 import Profile from './Profile'
 import Register from './Register'
 import Dashboard from './Dashboard'
 import Opportunities from './Opportunities'
+import MyApplications from './MyApplications'
+import AIMockTests from './AIMockTests'
+import ResumeAnalyzer from './ResumeAnalyzer'
 
+import OfficerDashboard from './OfficerDashboard'
+import OfficerCompanies from './OfficerCompanies'
+import OfficerOpportunities from './OfficerOpportunities'
+import OfficerApplicants from './OfficerApplicants'
+import OfficerAnalytics from './OfficerAnalytics'
 
 function App() {
   const path = window.location.pathname
 
+  // Student pages
   if (path === '/profile') {
     return <Profile />
   }
@@ -19,9 +29,43 @@ function App() {
   }
 
   if (path === '/opportunities') {
-  return <Opportunities />
+    return <Opportunities />
+  }
+
+  if (path === '/applications') {
+    return <MyApplications />
+  }
+
+  if (path === '/mock-tests') {
+  return <AIMockTests />
 }
 
+if (path === '/resume-analyzer') {
+  return <ResumeAnalyzer />
+}
+
+  // Placement Officer pages
+  if (path === '/officer/dashboard') {
+    return <OfficerDashboard />
+  }
+
+  if (path === '/officer/companies') {
+    return <OfficerCompanies />
+  }
+
+  if (path === '/officer/opportunities') {
+    return <OfficerOpportunities />
+  }
+
+  if (path === '/officer/applicants') {
+    return <OfficerApplicants />
+  }
+
+  if (path === '/officer/analytics') {
+    return <OfficerAnalytics />
+  }
+
+  // Authentication pages
   if (path === '/login') {
     return <Login />
   }
@@ -30,6 +74,7 @@ function App() {
     return <Register />
   }
 
+  // Landing page
   return (
     <div className="app">
 
@@ -107,6 +152,7 @@ function App() {
 
               <div className="visual-box">
                 <div className="visual-icon">✧</div>
+
                 <div>
                   <h3>Opportunities await.</h3>
                   <p>Your next chapter starts here.</p>
@@ -118,16 +164,25 @@ function App() {
                   <strong>01</strong>
                   <span>AI Preparation</span>
                 </div>
+
                 <div>
                   <strong>02</strong>
                   <span>Applications</span>
                 </div>
               </div>
 
-              <div className="visual-footer">
-                <span>DESIGNED FOR YOUR FUTURE</span>
+             <div className="visual-footer">
+                <span>
+                  <span className="footer-designed"></span>
+                  {' '}
+                <div>
+                  <span className="footer-future">DESIGNED FOR YOUR FUTURE</span>
+                </div>
+                </span>
+              
                 <span>✦</span>
               </div>
+           
             </div>
 
             <div className="floating-tag tag-top">

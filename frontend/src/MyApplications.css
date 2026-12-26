@@ -1,0 +1,391 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap');
+
+/* GLOBAL STYLING */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+  background: #F8F0F2;
+  color: #3A0E1E;
+}
+
+/* MAIN PAGE */
+
+.my-applications-page {
+  min-height: 100vh;
+  width: 100%;
+  padding: 55px 7%;
+  background: #F8F0F2;
+  color: #3A0E1E;
+}
+
+/* HEADER */
+
+.my-applications-header {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 18px;
+  margin: 0 auto 45px;
+}
+
+.applications-label {
+  display: block;
+  color: #8E2D3B;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.my-applications-header h1 {
+  display: block;
+  visibility: visible;
+  opacity: 1;
+  color: #3A0E1E;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 700;
+  margin: 0 0 15px;
+  text-align: center;
+}
+
+.my-applications-header p {
+  color: #76535E;
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0;
+  text-align: center;
+}
+
+.applications-back {
+  display: inline-block;
+  text-decoration: none;
+  color: #FFFFFF;
+  background: #3A0E1E;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.applications-back:hover {
+  background: #8E2D3B;
+  transform: translateY(-2px);
+}
+
+/* PLACEMENT JOURNEY BANNER */
+
+.applications-banner {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto 35px;
+  padding: 55px 35px;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #3A0E1E, #541729, #25101B);
+  color: #FFFFFF;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(58, 14, 30, 0.12);
+}
+
+.applications-banner > span {
+  display: block;
+  color: #E7C7CF;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  margin-bottom: 20px;
+}
+
+.applications-banner h2 {
+  display: block;
+  visibility: visible;
+  opacity: 1;
+  color: #FFFFFF;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(25px, 3.5vw, 38px);
+  line-height: 1.4;
+  margin: 0 auto 15px;
+  max-width: 800px;
+  text-align: center;
+}
+
+.applications-banner p {
+  color: #F5E9ED;
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 650px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* SUMMARY CARDS */
+
+.applications-summary {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto 45px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.applications-summary > div {
+  background: #FFFAFB;
+  border: 1px solid #E7C7CF;
+  border-radius: 20px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(58, 14, 30, 0.05);
+}
+
+.applications-summary span {
+  display: block;
+  color: #8E2D3B;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+.applications-summary h2 {
+  display: block;
+  visibility: visible;
+  opacity: 1;
+  color: #3A0E1E;
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  font-weight: 700;
+  margin: 0;
+  text-align: center;
+}
+
+/* APPLICATION RECORDS SECTION */
+
+.applications-records {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 35px;
+  background: #FFFAFB;
+  border: 1px solid #E7C7CF;
+  border-radius: 22px;
+  box-shadow: 0 10px 30px rgba(58, 14, 30, 0.05);
+}
+
+.applications-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.applications-title h2 {
+  display: block;
+  visibility: visible;
+  opacity: 1;
+  color: #3A0E1E;
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  margin: 0 0 10px;
+  text-align: center;
+}
+
+.applications-title p {
+  color: #76535E;
+  font-size: 14px;
+  margin: 0;
+  text-align: center;
+}
+
+.applications-title > span {
+  color: #8E2D3B;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* APPLICATION CARDS */
+
+.applications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.application-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 24px;
+  background: #F5E9ED;
+  border: 1px solid #E7C7CF;
+  border-radius: 17px;
+}
+
+.application-company-icon {
+  width: 55px;
+  height: 55px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+  background: #3A0E1E;
+  color: #FFFFFF;
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.application-information {
+  flex: 1;
+}
+
+.application-information h3 {
+  color: #3A0E1E;
+  font-size: 18px;
+  margin: 0 0 7px;
+}
+
+.application-information p {
+  color: #8E2D3B;
+  font-weight: 700;
+  font-size: 14px;
+  margin: 0 0 5px;
+}
+
+.application-information span {
+  color: #76535E;
+  font-size: 13px;
+}
+
+.application-status {
+  text-align: center;
+}
+
+.application-status span {
+  display: block;
+  color: #8E2D3B;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 9px;
+}
+
+.application-status strong {
+  display: inline-block;
+  color: #3A0E1E;
+  background: #E7C7CF;
+  padding: 9px 15px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* LOADING AND ERROR MESSAGES */
+
+.applications-message {
+  color: #3A0E1E;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 30px 10px;
+}
+
+/* EMPTY STATE */
+
+.applications-empty {
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.applications-empty > span {
+  display: block;
+  color: #8E2D3B;
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.applications-empty h3 {
+  color: #3A0E1E;
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  margin: 0 0 12px;
+}
+
+.applications-empty p {
+  color: #76535E;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.applications-empty a {
+  display: inline-block;
+  color: #FFFFFF;
+  background: #3A0E1E;
+  text-decoration: none;
+  padding: 13px 23px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.applications-empty a:hover {
+  background: #8E2D3B;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .my-applications-page {
+    padding: 35px 5%;
+  }
+
+  .applications-banner {
+    padding: 40px 20px;
+  }
+
+  .applications-summary {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .applications-records {
+    padding: 22px 15px;
+  }
+
+  .application-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .application-status {
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .my-applications-header h1 {
+    font-size: 36px;
+  }
+
+  .applications-banner h2 {
+    font-size: 25px;
+  }
+
+  .applications-title h2 {
+    font-size: 25px;
+  }
+}

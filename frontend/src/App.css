@@ -2,11 +2,11 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Allura&display=swap');
 
 :root {
-  --cherry: #3A0E1E;
-  --cranberry: #8E2D3B;
-  --mauve: #A07A80;
-  --blush: #E7C7CF;
-  --porcelain: #F5E9ED;
+  --cherry: #101820;
+  --cranberry: #354B60;
+  --mauve: #7394AC;
+  --blush: #B8D0DE;
+  --porcelain: #F0F5F7;
 }
 
 * {
@@ -48,9 +48,9 @@ a {
   width: 100%;
   top: 0;
   z-index: 20;
-  background: rgba(58, 14, 30, 0.55);
+  background: rgba(16, 24, 32, 0.55);
   backdrop-filter: blur(16px);
-  border-bottom: 1px solid rgba(231, 199, 207, 0.12);
+  border-bottom: 1px solid rgba(184, 208, 222, 0.12);
 }
 
 .brand {
@@ -81,7 +81,7 @@ a {
 }
 
 .nav-links a {
-  color: rgba(245, 233, 237, 0.75);
+  color: rgba(240, 245, 247, 0.75);
   font-size: 13px;
   transition: color 0.3s;
 }
@@ -92,7 +92,7 @@ a {
 
 .nav-button {
   padding: 12px 25px;
-  border: 1px solid rgba(231, 199, 207, 0.55);
+  border: 1px solid rgba(184, 208, 222, 0.55);
   border-radius: 30px;
   font-size: 13px;
   transition: 0.3s;
@@ -116,8 +116,8 @@ a {
   gap: 45px;
   overflow: hidden;
   background:
-    radial-gradient(ellipse at 80% 45%, rgba(142, 45, 59, 0.5), transparent 45%),
-    linear-gradient(120deg, #260914, #3A0E1E 50%, #481523);
+    radial-gradient(ellipse at 80% 45%, rgba(53, 75, 96, 0.5), transparent 45%),
+    linear-gradient(120deg, #101820, #101820 50%, #354B60);
 }
 
 .hero-grid {
@@ -126,8 +126,8 @@ a {
   z-index: -2;
   opacity: 0.13;
   background-image:
-    linear-gradient(rgba(231, 199, 207, 0.15) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(231, 199, 207, 0.15) 1px, transparent 1px);
+    linear-gradient(rgba(184, 208, 222, 0.15) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(184, 208, 222, 0.15) 1px, transparent 1px);
   background-size: 65px 65px;
   mask-image: linear-gradient(to bottom, black, transparent);
 }
@@ -143,7 +143,7 @@ a {
 .glow-one {
   width: 350px;
   height: 350px;
-  background: rgba(142, 45, 59, 0.65);
+  background: rgba(53, 75, 96, 0.65);
   top: 10%;
   left: -150px;
   animation: glowMove 12s ease-in-out infinite alternate;
@@ -152,7 +152,7 @@ a {
 .glow-two {
   width: 420px;
   height: 420px;
-  background: rgba(160, 122, 128, 0.3);
+  background: rgba(115, 148, 172, 0.3);
   right: -140px;
   bottom: -100px;
   animation: glowMove 15s ease-in-out infinite alternate-reverse;
@@ -169,13 +169,13 @@ a {
 .eyebrow {
   display: inline-block;
   padding: 10px 17px;
-  border: 1px solid rgba(231, 199, 207, 0.3);
+  border: 1px solid rgba(184, 208, 222, 0.3);
   border-radius: 30px;
   color: var(--blush);
   font-size: 10px;
   letter-spacing: 2px;
   margin-bottom: 30px;
-  background: rgba(231, 199, 207, 0.06);
+  background: rgba(184, 208, 222, 0.06);
 }
 
 .hero-content h1 {
@@ -196,7 +196,7 @@ a {
 
 .hero-content p {
   max-width: 470px;
-  color: rgba(245, 233, 237, 0.7);
+  color: rgba(240, 245, 247, 0.7);
   line-height: 1.9;
   font-size: 15px;
   margin: 28px 0 35px;
@@ -224,33 +224,33 @@ a {
 }
 
 .primary-button:hover {
-  background: white;
+  background: var(--porcelain);
   transform: translateY(-4px);
-  box-shadow: 0 10px 30px rgba(231, 199, 207, 0.2);
+  box-shadow: 0 10px 30px rgba(184, 208, 222, 0.2);
 }
 
 .secondary-button {
   padding: 15px 23px;
-  border: 1px solid rgba(231, 199, 207, 0.3);
+  border: 1px solid rgba(184, 208, 222, 0.3);
   border-radius: 6px;
   font-size: 13px;
   transition: 0.3s;
 }
 
 .secondary-button:hover {
-  background: rgba(231, 199, 207, 0.12);
+  background: rgba(184, 208, 222, 0.12);
 }
 
 .hero-note {
   margin-top: 45px;
-  color: rgba(245, 233, 237, 0.55);
+  color: rgba(240, 245, 247, 0.55);
   font-size: 11px;
   letter-spacing: 0.5px;
 }
 
 .status-dot,
 .live-dot {
-  color: #E7C7CF;
+  color: #B8D0DE;
   margin-right: 8px;
 }
 
@@ -269,11 +269,11 @@ a {
   min-height: 335px;
   padding: 27px;
   border-radius: 18px;
-  border: 1px solid rgba(231, 199, 207, 0.35);
+  border: 1px solid rgba(184, 208, 222, 0.35);
   background: linear-gradient(
     145deg,
-    rgba(245, 233, 237, 0.15),
-    rgba(142, 45, 59, 0.1)
+    rgba(240, 245, 247, 0.15),
+    rgba(53, 75, 96, 0.1)
   );
   backdrop-filter: blur(20px);
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
@@ -314,8 +314,8 @@ a {
   gap: 17px;
   align-items: center;
   border-radius: 12px;
-  background: rgba(245, 233, 237, 0.1);
-  border: 1px solid rgba(231, 199, 207, 0.2);
+  background: rgba(240, 245, 247, 0.1);
+  border: 1px solid rgba(184, 208, 222, 0.2);
 }
 
 .visual-icon {
@@ -335,7 +335,7 @@ a {
 }
 
 .visual-box p {
-  color: rgba(245, 233, 237, 0.65);
+  color: rgba(240, 245, 247, 0.65);
   font-size: 10px;
 }
 
@@ -349,7 +349,7 @@ a {
   flex: 1;
   padding: 14px;
   border-radius: 9px;
-  background: rgba(58, 14, 30, 0.45);
+  background: rgba(16, 24, 32, 0.45);
 }
 
 .visual-stats strong {
@@ -362,19 +362,19 @@ a {
 .visual-stats span {
   display: block;
   font-size: 10px;
-  color: rgba(245, 233, 237, 0.65);
+  color: rgba(240, 245, 247, 0.65);
   margin-top: 5px;
 }
 
 .visual-footer {
   padding-top: 15px;
-  border-top: 1px solid rgba(231, 199, 207, 0.2);
+  border-top: 1px solid rgba(184, 208, 222, 0.2);
 }
 
 .floating-tag {
   position: absolute;
   z-index: 3;
-  background: rgba(245, 233, 237, 0.95);
+  background: rgba(240, 245, 247, 0.95);
   color: var(--cherry);
   padding: 13px 18px;
   border-radius: 8px;
@@ -397,7 +397,7 @@ a {
 
 .orbit {
   position: absolute;
-  border: 1px solid rgba(231, 199, 207, 0.2);
+  border: 1px solid rgba(184, 208, 222, 0.2);
   border-radius: 50%;
   pointer-events: none;
 }
@@ -422,7 +422,7 @@ a {
   left: 8%;
   font-size: 9px;
   letter-spacing: 2px;
-  color: rgba(245, 233, 237, 0.5);
+  color: rgba(240, 245, 247, 0.5);
 }
 
 /* FEATURES */
@@ -445,7 +445,7 @@ a {
   display: block;
   visibility: visible;
   opacity: 1;
-  color: #3A0E1E;
+  color: #101820;
   font-family: 'Playfair Display', serif;
   font-size: clamp(30px, 4vw, 45px);
   margin: 20px 0 55px;
@@ -454,7 +454,7 @@ a {
 }
 
 .features h2 span {
-  color: #8E2D3B;
+  color: #354B60;
   font-style: italic;
 }
 
@@ -474,15 +474,15 @@ a {
   text-align: left;
   padding: 35px 30px;
   min-height: 230px;
-  background: white;
-  border: 1px solid rgba(142, 45, 59, 0.12);
+  background: var(--porcelain);
+  border: 1px solid rgba(53, 75, 96, 0.12);
   border-radius: 14px;
   transition: 0.4s;
 }
 
 .feature-card:hover {
   transform: translateY(-10px);
-  box-shadow: 0 20px 45px rgba(58, 14, 30, 0.12);
+  box-shadow: 0 20px 45px rgba(16, 24, 32, 0.12);
   border-color: var(--mauve);
 }
 
@@ -514,7 +514,7 @@ a {
 }
 
 .feature-card p {
-  color: #80646B;
+  color: #354B60;
   font-size: 13px;
   line-height: 1.8;
 }
@@ -524,7 +524,7 @@ a {
 .footer {
   padding: 55px 8%;
   text-align: center;
-  background: #260914;
+  background: #101820;
   color: var(--porcelain);
 }
 
@@ -539,7 +539,7 @@ a {
 
 .footer p {
   margin: 12px 0 25px;
-  color: rgba(245, 233, 237, 0.65);
+  color: rgba(240, 245, 247, 0.65);
   font-size: 13px;
 }
 
@@ -689,9 +689,9 @@ a {
 .login-page {
   min-height: 100vh;
   background:
-    radial-gradient(circle at 15% 20%, #8e2d3b55, transparent 35%),
-    radial-gradient(circle at 85% 80%, #a07a8033, transparent 35%),
-    #190d14;
+    radial-gradient(circle at 15% 20%, #354B6055, transparent 35%),
+    radial-gradient(circle at 85% 80%, #7394AC33, transparent 35%),
+    #101820;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -702,22 +702,22 @@ a {
   width: 100%;
   max-width: 470px;
   padding: 48px;
-  background: rgba(245, 233, 237, 0.97);
-  border: 1px solid #e7c7cf;
+  background: rgba(240, 245, 247, 0.97);
+  border: 1px solid #B8D0DE;
   border-radius: 22px;
   box-shadow: 0 25px 80px #00000055;
   animation: fadeUp 0.8s ease;
 }
 
 .login-label {
-  color: #8e2d3b;
+  color: #354B60;
   font-size: 11px;
   letter-spacing: 3px;
   font-weight: 700;
 }
 
 .login-card h1 {
-  color: #3a0e1e;
+  color: #101820;
   font-family: 'Playfair Display', serif;
   font-size: 38px;
   line-height: 1.25;
@@ -725,12 +725,12 @@ a {
 }
 
 .login-card h1 span {
-  color: #8e2d3b;
+  color: #354B60;
   font-style: italic;
 }
 
 .login-card p {
-  color: #80636b;
+  color: #354B60;
   font-size: 14px;
   margin-bottom: 30px;
 }
@@ -742,7 +742,7 @@ a {
 }
 
 .login-card label {
-  color: #3a0e1e;
+  color: #101820;
   font-size: 13px;
   font-weight: 600;
   margin-top: 8px;
@@ -752,18 +752,18 @@ a {
 .login-card select {
   width: 100%;
   padding: 14px;
-  border: 1px solid #d8b9c1;
+  border: 1px solid #B8D0DE;
   border-radius: 9px;
-  background: white;
-  color: #3a0e1e;
+  background: var(--porcelain);
+  color: #101820;
   font-size: 14px;
   outline: none;
 }
 
 .login-card input:focus,
 .login-card select:focus {
-  border-color: #8e2d3b;
-  box-shadow: 0 0 0 3px #8e2d3b18;
+  border-color: #354B60;
+  box-shadow: 0 0 0 3px #354B6018;
 }
 
 .login-card form button {
@@ -771,8 +771,8 @@ a {
   padding: 15px;
   border: none;
   border-radius: 9px;
-  background: #3a0e1e;
-  color: white;
+  background: #101820;
+  color: var(--porcelain);
   font-size: 15px;
   font-weight: 600;
   cursor: pointer;
@@ -780,14 +780,14 @@ a {
 }
 
 .login-card form button:hover {
-  background: #8e2d3b;
+  background: #354B60;
   transform: translateY(-2px);
 }
 
 .login-card > a {
   display: inline-block;
   margin-top: 25px;
-  color: #8e2d3b;
+  color: #354B60;
   font-size: 13px;
   text-decoration: none;
 }
@@ -828,13 +828,13 @@ a {
 }
 
 .login-page::before {
-  background: #8e2d3b;
+  background: #354B60;
   top: -130px;
   left: -100px;
 }
 
 .login-page::after {
-  background: #a07a80;
+  background: #7394AC;
   bottom: -150px;
   right: -100px;
   animation-delay: 2s;
@@ -955,13 +955,13 @@ a {
    Only targeted colour changes
 ========================================= */
 
-/* 1. P inside the PlaceIQ logo - Burgundy */
+/* 1. P inside the PlaceIQ logo - Navy */
 .app .navbar .brand-icon {
   color: var(--cherry) !important;
   -webkit-text-fill-color: var(--cherry) !important;
 }
 
-/* 2. Left and right outer strips - Burgundy */
+/* 2. Left and right outer strips - Navy */
 html,
 body,
 #root {
@@ -972,21 +972,20 @@ body,
   background: var(--cherry);
 }
 
-/* 3. Your career space - Pink */
+/* 3. Your career space - Powder Blue */
 .app .visual-heading {
   color: var(--blush) !important;
   -webkit-text-fill-color: var(--blush) !important;
 }
 
-/* 4. Opportunities await - Pink */
+/* 4. Opportunities await - Powder Blue */
 .app .visual-box h3 {
   color: var(--blush) !important;
   -webkit-text-fill-color: var(--blush) !important;
 }
 
-/* 5. Your journey matters - Burgundy */
+/* 5. Your journey matters - Navy */
 .app .tag-bottom {
   color: var(--cherry) !important;
   -webkit-text-fill-color: var(--cherry) !important;
 }
-
